@@ -469,9 +469,11 @@ class Table(object):
 
                 if quantity:
                     totale += quantity
-
+        # Aggiorno il totale nel SOF
         with self.recordToUpdate(sof_id) as record:
             record['totcargo_sof'] = totale
+        # Ricalcolo anche tutti i movimenti giornalieri
+        self.db.table('shipsteps.daily_sofdetails').ricalcolaTotali(sof_id=sof_id)
 
    #def pyColumn_carico_del_sof(self,record,field):
    #    

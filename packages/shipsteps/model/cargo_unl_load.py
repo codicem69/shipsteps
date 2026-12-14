@@ -65,3 +65,44 @@ class Table(object):
                                             WHEN $operation = 'U' THEN 'Receivers' ELSE '' END """,
                             dtype='T', name_long='sof_shiprec')
         #tbl.aliasColumn('agency_id','@arrival_id.agency_id')
+
+    def trigger_onUpdated(self, record=None, old_record=None):
+        if self.currentTrigger.parent:
+            return
+
+        # Controllo che sia cambiata effettivamente la quantità
+        if old_record and old_record.get('quantity') == record.get('quantity'):
+            return
+        cargo_id = record.get('id')
+        if cargo_id:
+            self.aggiornaSofDaCargo(cargo_id)
+
+    def aggiornaSofDaCargo(self, cargo_id=None):
+
+        if not cargo_id:
+            return
+    
+        tbl_sof_cargo = self.db.table('shipsteps.sof_cargo')
+        tbl_sof = self.db.table('shipsteps.sof')
+    
+        # Recupero tutti i SOF collegati a questo cargo
+        rows = tbl_sof_cargo.query(
+            columns='$sof_id',
+            where='$cargo_unl_load_id=:cargo_id',
+            cargo_id=cargo_id
+        ).fetch()
+    
+        sof_ids = set()
+    
+        for row in rows:
+            sof_id = row['sof_id']
+            if sof_id:
+                sof_ids.add(sof_id)
+    
+        # Aggiorno il totale di ogni SOF interessato
+        for sof_id in sof_ids:
+            self.db.deferToCommit(
+                tbl_sof.aggiornaTotCargo,
+                sof_id=sof_id,
+                _deferredId=sof_id
+            )
