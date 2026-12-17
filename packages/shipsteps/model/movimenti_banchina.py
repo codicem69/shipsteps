@@ -4,7 +4,8 @@ class Table(object):
     def config_db(self,pkg):
         tbl=pkg.table('movimenti_banchina', pkey='id', name_long='!![en]Movement on quay', name_plural='!![en]Movements on quay',caption_field='id')
         self.sysFields(tbl)
-        tbl.column('arrival_id', size='22', name_long='Arrivo').relation('arrival.id',relation_name='mov_banchina', mode='foreignkey', onDelete='cascade')
+        tbl.column('arrival_id', size='22', name_long='Arrivo').relation('arrival.id',relation_name='mov_banchina', mode='foreignkey', 
+                                                                         onDelete='cascade',onDuplicate=False)
         tbl.column('movement_ts', dtype='DH', name_long='Data/Ora',validate_notnull=True)
         tbl.column('dock_from_id', size='22', name_long='!![en]FROM',defaultFrom='@arrival_id.dock_id',validate_notnull=True).relation('dock.id',onDuplicate=False)
         tbl.column('dock_to_id', size='22', name_long='!![en]TO',validate_notnull=True).relation('dock.id',onDuplicate=False)
