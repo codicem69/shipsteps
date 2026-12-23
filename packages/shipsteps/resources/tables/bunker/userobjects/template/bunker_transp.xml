@@ -1,290 +1,165 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <GenRoBag><_ins_ts _tag="__ins_ts" _T="DH" dtype="DH" name_long="!![en]Insert date" indexed="True::B" group="zzz" onInserting="setTSNow" _sysfield="True::B" as="t0___ins_ts">2023-04-03T11:59:22.010443+02:00</_ins_ts>
 <_del_ts _tag="__del_ts" _T="NN" dtype="DH" name_long="!![en]Logical delete date" indexed="True::B" group="zzz" _sysfield="True::B" as="t0___del_ts"></_del_ts>
-<_mod_ts _tag="__mod_ts" _T="DH" dtype="DH" name_long="!![en]Update date" indexed="True::B" group="zzz" onInserting="setTSNow" onUpdating="setTSNow" _sysfield="True::B" print_width="26::L" as="t0___mod_ts">2024-06-13T17:03:29.431062+02:00</_mod_ts>
+<_mod_ts _tag="__mod_ts" _T="DH" dtype="DH" name_long="!![en]Update date" indexed="True::B" group="zzz" onInserting="setTSNow" onUpdating="setTSNow" _sysfield="True::B" print_width="26::L" as="t0___mod_ts">2026-12-23T16:30:56.518985+01:00</_mod_ts>
 <_ins_user _tag="__ins_user" _T="NN" name_long="!![en]User Insert" group="zzz" onInserting="setCurrentUser" _sysfield="True::B" dtype="T" as="t0___ins_user"></_ins_user>
 <identifier size=":120" unique="True::B" indexed="True::B" sql_value="COALESCE(:tbl,:pkg,'')||:objtype||:code|| CASE WHEN :private THEN :userid ELSE '' END" dtype="A" as="t0_identifier">shipsteps.bunkertemplatebunker_transp</identifier>
-<code size=":40" name_long="!![en]Code" indexed="y" dtype="A" print_width="30::L" as="t0_code">bunker_transp</code>
-<objtype size=":20" name_long="!![en]Object Type" indexed="y" dtype="A" print_width="15::L" as="t0_objtype">template</objtype>
-<pkg size=":50" name_long="!![en]Package" dtype="A" print_width="30::L" as="t0_pkg">shipsteps</pkg>
+<code size=":40" name_long="!![en]Code" indexed="True::B" validate_notnull="True::B" dtype="A" print_width="30::L" as="t0_code">bunker_transp</code>
+<objtype size=":20" name_long="!![en]Object Type" indexed="True::B" dtype="A" print_width="15::L" as="t0_objtype">template</objtype>
+<pkg size=":50" name_long="!![en]Package" defaultFrom="@tbl.pkgid" dtype="A" print_width="30::L" as="t0_pkg">shipsteps</pkg>
 <tbl size=":50" name_long="!![en]Table" dtype="A" print_width="30::L" as="t0_tbl">shipsteps.bunker</tbl>
-<userid size=":50" name_long="!![en]User ID" indexed="y" dtype="A" print_width="30::L" as="t0_userid">admin</userid>
-<description size=":50" name_long="!![en]Description" indexed="y" dtype="A" print_width="30::L" as="t0_description">Bunker Application to Transportation</description>
+<userid size=":50" name_long="!![en]User ID" indexed="True::B" dtype="A" print_width="30::L" as="t0_userid">admin</userid>
+<description size=":50" name_long="!![en]Description" indexed="True::B" dtype="A" print_width="30::L" as="t0_description">Bunker Application to Transportation</description>
 <notes _T="NN" dtype="T" name_long="!![en]Notes" as="t0_notes"></notes>
-<data dtype="X" name_long="!![en]Data" print_width="12::L" as="t0_data"><content>&lt;div&gt;
-	&lt;table cellpadding="1" cellspacing="1" style="border-collapse:collapse;margin-left:10px;margin-top:15px;width:19cm;"&gt;
-		&lt;tbody&gt;
-			&lt;tr&gt;
-				&lt;td style="text-align: center;border:1px solid" width="180px"&gt;
-					&lt;span style="font-size:9px;"&gt;&lt;span style="font-family:arial,helvetica,sans-serif;"&gt;$virtual_stamp&lt;/span&gt;&lt;/span&gt;&lt;/td&gt;
-				&lt;td&gt;
-					&lt;div&gt;
-						&lt;span style="font-size:12px;"&gt;&lt;strong&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; Alla CAPITANERIA DI PORTO - GUARDIA COSTIERIA di $porto&lt;/span&gt;&lt;/strong&gt;&lt;/span&gt;&lt;/div&gt;
-					&lt;div&gt;
-						&lt;strong&gt;&lt;span style="font-size:12px;"&gt;&lt;em&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; Sezione TECNICA&lt;/span&gt;&lt;/em&gt;&lt;/span&gt;&lt;/strong&gt;&lt;br /&gt;
-						&amp;nbsp;&lt;/div&gt;
-				&lt;/td&gt;
-			&lt;/tr&gt;
-		&lt;/tbody&gt;
-	&lt;/table&gt;
-	&lt;div&gt;
-		&amp;nbsp;&lt;/div&gt;
-&lt;/div&gt;
-&lt;div&gt;
-	&lt;span style="font-size:12px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&amp;nbsp; &lt;/span&gt;&lt;/span&gt;&lt;br /&gt;
-	&lt;table cellpadding="1" cellspacing="1" style="border-collapse:collapse;margin-left:10px;width:19cm;"&gt;
-		&lt;tbody&gt;
-			&lt;tr&gt;
-				&lt;td colspan="6"&gt;
-					&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;Il sottoscritto &lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&lt;strong&gt;$agent_name,&lt;/strong&gt; &lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;Agente raccomandatario marittimo del/della &lt;/span&gt;&lt;/span&gt;&lt;strong&gt;&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&lt;strong&gt;$imbarcazione_nome&lt;/strong&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/strong&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/td&gt;
-			&lt;/tr&gt;
-			&lt;tr&gt;
-				&lt;td colspan="6"&gt;
-					&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;di bandiera &lt;strong&gt;$bandiera&lt;/strong&gt;&lt;em&gt;&lt;strong&gt;, &lt;/strong&gt;&lt;/em&gt;numero IMO &lt;strong&gt;$imo &lt;/strong&gt;&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;ormeggiata/prevista ormeggiare nel porto di $porto presso la banchina:&lt;/span&gt;&lt;/span&gt;&lt;strong&gt;&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt; &lt;strong&gt;$banchina&lt;/strong&gt;&lt;/span&gt;&lt;/span&gt;&lt;/strong&gt;&lt;/span&gt;&lt;/span&gt;&lt;/td&gt;
-			&lt;/tr&gt;
-			&lt;tr&gt;
-				&lt;td colspan="6" style="text-align: center;"&gt;
-					&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&lt;strong&gt;CHIEDE&lt;/strong&gt;&lt;/span&gt;&lt;/span&gt;&lt;/td&gt;
-			&lt;/tr&gt;
-			&lt;tr&gt;
-				&lt;td colspan="6"&gt;
-					&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;di essere autorizzato ad effettuare operazioni di bunkeraggio del seguente prodotto &lt;em&gt;(di cui si allega apposita scheda tecnica)&lt;/em&gt;:&lt;/span&gt;&lt;/span&gt;&lt;/td&gt;
-			&lt;/tr&gt;
-		&lt;/tbody&gt;
-	&lt;/table&gt;
-&lt;/div&gt;
-&lt;div&gt;
-	&lt;table border="1" cellpadding="1" cellspacing="1" row_datasource="@bunker_righe" style="border-collapse:collapse;margin-left:10px;width:19cm;"&gt;
-		&lt;tbody&gt;
-			&lt;tr&gt;
-				&lt;td colspan="1" style="text-align: center;"&gt;
-					&lt;strong&gt;&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;Nome prodotto - Categoria - Classe&lt;/span&gt;&lt;/span&gt;&lt;/strong&gt;&lt;/td&gt;
-				&lt;td colspan="1" style="text-align: center;"&gt;
-					&lt;strong&gt;&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;Quantit&amp;agrave;&lt;/span&gt;&lt;/span&gt;&lt;/strong&gt;&lt;/td&gt;
-				&lt;td colspan="1" style="text-align: center;"&gt;
-					&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&lt;strong&gt;Tenore di zolfo&lt;/strong&gt;&lt;/span&gt;&lt;/span&gt;&lt;/td&gt;
-				&lt;td colspan="1" style="text-align: center;"&gt;
-					&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&lt;strong&gt;Punto d&amp;#39;infiammabilit&amp;agrave;&lt;/strong&gt;&lt;/span&gt;&lt;/span&gt;&lt;/td&gt;
-				&lt;td colspan="1" style="text-align: center;"&gt;
-					&lt;div&gt;
-						&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&lt;strong&gt;Combustibile&lt;/strong&gt;&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;
-					&lt;div&gt;
-						&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&lt;strong&gt;denaturato - SI o NO&lt;/strong&gt;&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;
-				&lt;/td&gt;
-			&lt;/tr&gt;
-			&lt;tr&gt;
-				&lt;td colspan="1" style="text-align: center;"&gt;
-					&lt;strong&gt;&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;$prodotto&lt;/span&gt;&lt;/span&gt;&lt;/strong&gt;&lt;/td&gt;
-				&lt;td colspan="1" style="text-align: center;"&gt;
-					&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&lt;strong&gt;$quantity&lt;/strong&gt;&lt;/span&gt;&lt;/span&gt;&lt;/td&gt;
-				&lt;td colspan="1" style="text-align: center;"&gt;
-					&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&lt;strong&gt;$zolfo&lt;/strong&gt;&lt;/span&gt;&lt;/span&gt;&lt;/td&gt;
-				&lt;td colspan="1" style="text-align: center;"&gt;
-					&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&lt;strong&gt;$punto_infiam&lt;/strong&gt;&lt;/span&gt;&lt;/span&gt;&lt;/td&gt;
-				&lt;td colspan="1" style="text-align: center;"&gt;
-					&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&lt;strong&gt;$denaturato&lt;/strong&gt;&lt;/span&gt;&lt;/span&gt;&lt;/td&gt;
-			&lt;/tr&gt;
-		&lt;/tbody&gt;
-	&lt;/table&gt;
-	&lt;div style="text-align: justify;"&gt;
-		&lt;table cellpadding="1" cellspacing="1" style="border-collapse:collapse;margin-left:10px;width:19cm;"&gt;
-			&lt;tbody&gt;
-				&lt;tr&gt;
-					&lt;td width="225px"&gt;
-						&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;all&amp;#39;imbarcazione che rappresento per il giorno&lt;/span&gt;&lt;/span&gt;&lt;/td&gt;
-					&lt;td class="td_bord_bot"&gt;
-						&lt;strong&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&lt;span style="font-size:11px;"&gt;$date_bunk&lt;/span&gt;&lt;/span&gt;&lt;/strong&gt;&lt;/td&gt;
-					&lt;td width="90px"&gt;
-						&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;a partire dalle ore&lt;/span&gt;&lt;/span&gt;&lt;/td&gt;
-					&lt;td class="td_bord_bot"&gt;
-						&lt;strong&gt;&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;$time_bunk&lt;/span&gt;&lt;/span&gt;&lt;/strong&gt;&lt;/td&gt;
-					&lt;td width="130px"&gt;
-						&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;per la duranta presunta di&lt;/span&gt;&lt;/span&gt;&lt;/td&gt;
-					&lt;td class="td_bord_bot"&gt;
-						&lt;strong&gt;&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;$durata&lt;/span&gt;&lt;/span&gt;&lt;/strong&gt;&lt;/td&gt;
-					&lt;td&gt;
-						&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;ore sotto il controllo&lt;/span&gt;&lt;/span&gt;&lt;/td&gt;
-				&lt;/tr&gt;
-			&lt;/tbody&gt;
-		&lt;/table&gt;
-		&lt;table cellpadding="1" cellspacing="1" style="border-collapse:collapse;margin-left:10px;width:19cm;"&gt;
-			&lt;tbody&gt;
-				&lt;tr&gt;
-					&lt;td width="200px"&gt;
-						&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;del membro dell&amp;#39;equipaggio denominato&lt;/span&gt;&lt;/span&gt;&lt;/td&gt;
-					&lt;td class="td_bord_bot"&gt;
-						&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&lt;strong&gt;$name_off&lt;/strong&gt;&lt;/span&gt;&lt;/span&gt;&lt;/td&gt;
-					&lt;td width="110px"&gt;
-						&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&amp;nbsp;&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;avente la qualifica di &lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/td&gt;
-					&lt;td class="td_bord_bot" colspan="4"&gt;
-						&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&amp;nbsp;&lt;strong&gt;$rank_off&lt;/strong&gt;&lt;/span&gt;&lt;/span&gt;&lt;/td&gt;
-				&lt;/tr&gt;
-			&lt;/tbody&gt;
-		&lt;/table&gt;
-		&lt;div style="text-align: center;"&gt;
-			&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&lt;strong&gt;MEDIANTE&lt;/strong&gt;&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;
-		&lt;table cellpadding="1" cellspacing="1" style="border-collapse:collapse;margin-left:10px;width:19cm;"&gt;
-			&lt;tbody&gt;
-				&lt;tr&gt;
-					&lt;td width="270px"&gt;
-						&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;l&amp;#39;utilizzo delle seguenti autobotti appartenenti alla ditta&lt;/span&gt;&lt;/span&gt;&lt;/td&gt;
-					&lt;td class="td_bord_bot" width="280px"&gt;
-						&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&lt;strong&gt;$ditta_trasp&lt;/strong&gt;&lt;/span&gt;&lt;/span&gt;&lt;/td&gt;
-					&lt;td width="65px"&gt;
-						&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&amp;nbsp;&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;iscritta al n&amp;deg;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/td&gt;
-					&lt;td class="td_bord_bot" colspan="4"&gt;
-						&lt;strong&gt;&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&amp;nbsp;$iscr_dt&lt;/span&gt;&lt;/span&gt;&lt;/strong&gt;&lt;/td&gt;
-				&lt;/tr&gt;
-			&lt;/tbody&gt;
-		&lt;/table&gt;
-		&lt;div&gt;
-			&amp;nbsp;&amp;nbsp; &lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;del registro istituito da codesta Capitaneria di Porto ai sensi dell&amp;#39;articolo 68 del Codice della Navigazione e che trasportano combustibile proveniente &lt;/span&gt;&lt;/span&gt;&lt;/div&gt;
-		&lt;div&gt;
-			&lt;table cellpadding="1" cellspacing="1" style="border-collapse:collapse;margin-left:10px;width:19cm;"&gt;
-				&lt;tbody&gt;
-					&lt;tr&gt;
-						&lt;td width="50px"&gt;
-							&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;della ditta&lt;/span&gt;&lt;/span&gt;&lt;/td&gt;
-						&lt;td class="td_bord_bot" width="280px"&gt;
-							&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&lt;strong&gt;$ditta_forn&lt;/strong&gt;&lt;/span&gt;&lt;/span&gt;&lt;/td&gt;
-						&lt;td width="65px"&gt;
-							&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&amp;nbsp;&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;iscritta al n&amp;deg;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/td&gt;
-						&lt;td class="td_bord_bot" colspan="4"&gt;
-							&lt;strong&gt;&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&amp;nbsp;$iscr_forn&lt;/span&gt;&lt;/span&gt;&lt;/strong&gt;&lt;/td&gt;
-					&lt;/tr&gt;
-				&lt;/tbody&gt;
-			&lt;/table&gt;
-			&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp; del Registro delle imprese autorizzate ad effettuare operazioni di bunkeraggio tenuto da codesta Capitaneria di Porto ai sensi del D.lgs. 205/2007&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;
-		&lt;div style="text-align: center;"&gt;
-			&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&lt;strong&gt;DICHIARA&lt;/strong&gt;&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;
-		&lt;div&gt;
-			&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp; - di essere a conoscenza delle norme contenute nel &amp;ldquo;Regolamento per le operazioni di rifornimento di combustibili liquidi ed oli lubrificanti nel &lt;/span&gt;&lt;/span&gt;&lt;/div&gt;
-		&lt;div&gt;
-			&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; porto di Ortona&amp;rdquo;;&lt;br /&gt;
-			&amp;nbsp;&amp;nbsp;&amp;nbsp; - che osserver&amp;agrave; le eventuali misure aggiuntive di sicurezza che codesto Comando riterr&amp;agrave; opportuno prescrivere nell&amp;#39;atto di autorizzazione;&lt;br /&gt;
-			&amp;nbsp;&amp;nbsp;&amp;nbsp; - che i mezzi antincendio di bordo sono in perfette condizioni e pronti all&amp;#39;impiego mediante personale facente parte dell&amp;#39;equipaggio e&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;
-		&lt;div&gt;
-			&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp; munito dei certificati prescritti dalla STCW in materia antincendio.&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;
-	&lt;/div&gt;
-	&lt;table cellpadding="1" cellspacing="1" style="border-collapse:collapse;margin-left:10px;width:19cm;"&gt;
-		&lt;tbody&gt;
-			&lt;tr&gt;
-				&lt;td width="50px"&gt;
-					&lt;div&gt;
-						&amp;nbsp;&lt;/div&gt;
-				&lt;/td&gt;
-				&lt;td valign="top" width="300px"&gt;
-					&amp;nbsp;&lt;/td&gt;
-				&lt;td&gt;
-					&lt;div&gt;
-						&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&lt;em&gt;Agenzia Marittima - $agency_name&lt;/em&gt;&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;
-				&lt;/td&gt;
-			&lt;/tr&gt;
-			&lt;tr&gt;
-				&lt;td&gt;
-					&amp;nbsp;&lt;/td&gt;
-				&lt;td&gt;
-					&amp;nbsp;&lt;/td&gt;
-				&lt;td style="text-align: center;"&gt;
-					&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&lt;em&gt;$agency_stamp&lt;/em&gt;&lt;/span&gt;&lt;/span&gt;&lt;/td&gt;
-			&lt;/tr&gt;
-		&lt;/tbody&gt;
-	&lt;/table&gt;
-&lt;/div&gt;
-&lt;div&gt;
-	&lt;table cellpadding="1" cellspacing="1" style="border-collapse:collapse;margin-left:10px;width:19cm;"&gt;
-		&lt;tbody&gt;
-			&lt;tr&gt;
-				&lt;td class="td_bord_top" colspan="4" style="text-align: center;"&gt;
-					&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&lt;strong&gt;SPAZIO RISERVATO ALLA DITTA TRASPORTATRICE DEL PRODOTTO&lt;/strong&gt;&lt;/span&gt;&lt;/span&gt;&lt;/td&gt;
-			&lt;/tr&gt;
-			&lt;tr&gt;
-				&lt;td width="70px"&gt;
-					&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;Il sottoscritto&lt;/span&gt;&lt;/span&gt;&lt;/td&gt;
-				&lt;td class="td_bord_bot" width="150px"&gt;
-					&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&lt;strong&gt;$lg_ditta_transp&lt;/strong&gt;&lt;/span&gt;&lt;/span&gt;&lt;/td&gt;
-				&lt;td width="160px"&gt;
-					&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;L.G. rappresentante della ditta&lt;/span&gt;&lt;/span&gt;&lt;/td&gt;
-				&lt;td class="td_bord_bot"&gt;
-					&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&lt;strong&gt;$ditta_trasp&lt;/strong&gt;&lt;/span&gt;&lt;/span&gt;&lt;/td&gt;
-			&lt;/tr&gt;
-			&lt;tr&gt;
-				&lt;td colspan="4"&gt;
-					&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;Incaricata ad eseguire le operazioni di bunkeraggio di cui alla presente istanza da parte della ditta fornitrice denominata&lt;/span&gt;&lt;/span&gt;&lt;/td&gt;
-			&lt;/tr&gt;
-			&lt;tr&gt;
-				&lt;td class="td_bord_bot" colspan="2"&gt;
-					&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&lt;strong&gt;$ditta_forn&lt;/strong&gt;&lt;/span&gt;&lt;/span&gt;&lt;/td&gt;
-				&lt;td colspan="2"&gt;
-					&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;del prodotto come sopra descritto per caratteristiche qualitative e quantitative.&lt;/span&gt;&lt;/span&gt;&lt;/td&gt;
-			&lt;/tr&gt;
-		&lt;/tbody&gt;
-	&lt;/table&gt;
-	&lt;div style="text-align: center;"&gt;
-		&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&lt;strong&gt;DICHIARA&lt;/strong&gt;&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;
-	&lt;div&gt;
-		&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp; di essere a conoscenza delle norme che disciplinano il bunkeraggio nel Porto di Ortona e di assoggettarsi e uniformarsi alle prescrizioni contenute&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;
-	&lt;div&gt;
-		&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&amp;nbsp;&amp;nbsp;&amp;nbsp; nel regolamento;&lt;br /&gt;
-		&amp;nbsp;&amp;nbsp;&amp;nbsp; Che le autobotti saranno impiegate secondo il seguente programma:&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;
-&lt;/div&gt;
-&lt;div&gt;
-	&lt;table border="1" cellpadding="1" cellspacing="1" style="border-collapse:collapse;margin-left:10px;width:19cm;"&gt;
-		&lt;tbody&gt;
-			&lt;tr&gt;
-				&lt;td style="text-align: center;"&gt;
-					&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&lt;strong&gt;GIORNO DI LAVORO&lt;/strong&gt;&lt;/span&gt;&lt;/span&gt;&lt;/td&gt;
-				&lt;td style="text-align: center;"&gt;
-					&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&lt;strong&gt;TARGA VEICOLO / NOMINATIVO AUTISTA&lt;/strong&gt;&lt;/span&gt;&lt;/span&gt;&lt;/td&gt;
-			&lt;/tr&gt;
-			&lt;tr&gt;
-				&lt;td&gt;
-					&amp;nbsp;&lt;/td&gt;
-				&lt;td&gt;
-					&amp;nbsp;&lt;/td&gt;
-			&lt;/tr&gt;
-			&lt;tr&gt;
-				&lt;td&gt;
-					&amp;nbsp;&lt;/td&gt;
-				&lt;td&gt;
-					&amp;nbsp;&lt;/td&gt;
-			&lt;/tr&gt;
-			&lt;tr&gt;
-				&lt;td&gt;
-					&amp;nbsp;&lt;/td&gt;
-				&lt;td&gt;
-					&amp;nbsp;&lt;/td&gt;
-			&lt;/tr&gt;
-		&lt;/tbody&gt;
-	&lt;/table&gt;
-	&lt;div&gt;
-		&lt;span style="font-size:10px;"&gt;&amp;nbsp;&amp;nbsp; &lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;Che il prodotto da consegnare &amp;egrave; conforme a quanto dichiarato nella presente istanza;&lt;br /&gt;
-		&amp;nbsp;&amp;nbsp; Che il personale autista &amp;egrave; regolarmente assunto alle nostre dipendenze/alle dipendenze della ditta che effettua il trasporto ed &amp;egrave; munito di tutti i requisiti &lt;/span&gt;&lt;/span&gt;&lt;/div&gt;
-	&lt;div&gt;
-		&lt;span style="font-size:10px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&amp;nbsp;&amp;nbsp; relativi alla condotta del mezzo impiegato per il rifornimento nonch&amp;eacute; &amp;egrave; stato indottrinato circa i contenuti del &amp;ldquo;Regolamento per le operazioni di &lt;/span&gt;&lt;/span&gt;&lt;/div&gt;
-	&lt;div&gt;
-		&lt;span style="font-size:10px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&amp;nbsp;&amp;nbsp; rifornimento di combustibili liquidi ed oli lubrificanti nel Porto di Ortona&amp;rdquo;.&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;
-	&lt;div&gt;
-		&lt;table cellpadding="1" cellspacing="1" style="border-collapse:collapse;margin-left:10px;width:19cm;"&gt;
-			&lt;tbody&gt;
-				&lt;tr&gt;
-					&lt;td width="350px"&gt;
-						&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&lt;strong&gt;$porto &lt;u&gt;$data_attuale&lt;/u&gt;&lt;/strong&gt;&lt;/span&gt;&lt;/span&gt;&lt;/td&gt;
-					&lt;td&gt;
-						&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;IL RAPPRESENTANTE DELLA DITTA&lt;/span&gt;&lt;/span&gt;&lt;/td&gt;
-				&lt;/tr&gt;
-				&lt;tr&gt;
-					&lt;td width="350px"&gt;
-						&amp;nbsp;&lt;/td&gt;
-					&lt;td&gt;
-						&amp;nbsp;&lt;/td&gt;
-				&lt;/tr&gt;
-			&lt;/tbody&gt;
-		&lt;/table&gt;
-	&lt;/div&gt;
-&lt;/div&gt;
-&lt;div&gt;
-	&amp;nbsp;&lt;/div&gt;</content>
+<data dtype="X" name_long="!![en]Data" print_width="12::L" as="t0_data"><content>&lt;div class="genropy-print-container"&gt;
+
+    &lt;!-- INTESTAZIONE --&gt;
+    &lt;table class="header-table"&gt;
+        &lt;tbody&gt;
+            &lt;tr&gt;
+                &lt;td class="box-stamp"&gt;
+                    $virtual_stamp
+                &lt;/td&gt;
+                &lt;td class="box-dest"&gt;
+                    &lt;div style="font-size: 11.5px; font-weight: bold;"&gt;
+                        Alla CAPITANERIA DI PORTO - GUARDIA COSTIERA di $porto
+                    &lt;/div&gt;
+                    &lt;div style="font-size: 10.5px; font-weight: bold; font-style: italic; margin-top: 2px;"&gt;
+                        Sezione TECNICA
+                    &lt;/div&gt;
+                &lt;/td&gt;
+            &lt;/tr&gt;
+        &lt;/tbody&gt;
+    &lt;/table&gt;
+
+    &lt;!-- DATI ISTANZA --&gt;
+    &lt;p class="form-p"&gt;
+        Il sottoscritto &lt;span class="val"&gt;$agent_name&lt;/span&gt;, Agente raccomandatario marittimo del/della 
+        &lt;span class="val"&gt;$imbarcazione_nome&lt;/span&gt;, di bandiera &lt;span class="val"&gt;$bandiera&lt;/span&gt;, 
+        numero IMO &lt;span class="val"&gt;$imo&lt;/span&gt;, ormeggiata/prevista ormeggiare nel porto di $porto presso la banchina: 
+        &lt;span class="val"&gt;$banchina&lt;/span&gt;.
+    &lt;/p&gt;
+
+    &lt;div class="title-center"&gt;CHIEDE&lt;/div&gt;
+
+    &lt;p class="form-p"&gt;
+        di essere autorizzato ad effettuare operazioni di bunkeraggio del seguente prodotto &lt;em&gt;(di cui si allega apposita scheda tecnica)&lt;/em&gt;:
+    &lt;/p&gt;
+
+    &lt;!-- TABELLA PRODOTTI (GENROPY DATASOURCE) --&gt;
+    &lt;table class="data-table" row_datasource="@bunker_righe"&gt;
+        &lt;thead&gt;
+            &lt;tr&gt;
+                &lt;th style="width: 32%;"&gt;Nome prodotto - Categoria - Classe&lt;/th&gt;
+                &lt;th style="width: 15%;"&gt;Quantità&lt;/th&gt;
+                &lt;th style="width: 15%;"&gt;Tenore di zolfo&lt;/th&gt;
+                &lt;th style="width: 18%;"&gt;Punto d'infiammabilità&lt;/th&gt;
+                &lt;th style="width: 20%;"&gt;Combustibile&lt;br&gt;denaturato (SI/NO)&lt;/th&gt;
+            &lt;/tr&gt;
+        &lt;/thead&gt;
+        &lt;tbody&gt;
+            &lt;tr style="text-align: center;"&gt;
+                &lt;td style="text-align: left; font-weight: bold;"&gt;$prodotto&lt;/td&gt;
+                &lt;td&gt;&lt;strong&gt;$quantity&lt;/strong&gt;&lt;/td&gt;
+                &lt;td&gt;$zolfo&lt;/td&gt;
+                &lt;td&gt;$punto_infiam&lt;/td&gt;
+                &lt;td&gt;$denaturato&lt;/td&gt;
+            &lt;/tr&gt;
+        &lt;/tbody&gt;
+    &lt;/table&gt;
+
+    &lt;!-- DETTAGLI OPERATIVI --&gt;
+    &lt;p class="form-p"&gt;
+        all'imbarcazione che rappresento per il giorno &lt;span class="val"&gt;$date_bunk&lt;/span&gt; 
+        a partire dalle ore &lt;span class="val"&gt;$time_bunk&lt;/span&gt; 
+        per la durata presunta di &lt;span class="val"&gt;$durata&lt;/span&gt; ore sotto il controllo del membro dell'equipaggio denominato 
+        &lt;span class="val"&gt;$name_off&lt;/span&gt; avente la qualifica di &lt;span class="val"&gt;$rank_off&lt;/span&gt;.
+    &lt;/p&gt;
+
+    &lt;div class="title-center"&gt;MEDIANTE&lt;/div&gt;
+
+    &lt;p class="form-p"&gt;
+        l'utilizzo delle seguenti autobotti appartenenti alla ditta &lt;span class="val"&gt;$ditta_trasp&lt;/span&gt; 
+        iscritta al n° &lt;span class="val"&gt;$iscr_dt&lt;/span&gt; del registro istituito da codesta Capitaneria di Porto ai sensi dell'articolo 68 del Codice della Navigazione e che trasportano combustibile proveniente dalla ditta 
+        &lt;span class="val"&gt;$ditta_forn&lt;/span&gt; iscritta al n° &lt;span class="val"&gt;$iscr_forn&lt;/span&gt; del Registro delle imprese autorizzate ad effettuare operazioni di bunkeraggio tenuto da codesta Capitaneria di Porto ai sensi del D.lgs. 205/2007.
+    &lt;/p&gt;
+
+    &lt;div class="title-center"&gt;DICHIARA&lt;/div&gt;
+
+    &lt;ul class="decl-list"&gt;
+        &lt;li&gt;di essere a conoscenza delle norme contenute nel “Regolamento per le operazioni di rifornimento di combustibili liquidi ed oli lubrificanti nel porto di Ortona”;&lt;/li&gt;
+        &lt;li&gt;che osserverà le eventuali misure aggiuntive di sicurezza che codesto Comando riterrà opportuno prescrivere nell'atto di autorizzazione;&lt;/li&gt;
+        &lt;li&gt;che i mezzi antincendio di bordo sono in perfette condizioni e pronti all'impiego mediante personale facente parte dell'equipaggio e munito dei certificati prescritti dalla STCW in materia antincendio.&lt;/li&gt;
+    &lt;/ul&gt;
+
+    &lt;!-- TIMBRO E FIRMA AGENZIA --&gt;
+    &lt;table class="signature-table"&gt;
+        &lt;tbody&gt;
+            &lt;tr&gt;
+                &lt;td style="width: 48%;"&gt;&lt;/td&gt;
+                &lt;td class="stamp-container" style="width: 52%;"&gt;
+                    &lt;em&gt;Agenzia Marittima - $agency_name&lt;/em&gt;
+                    $agency_stamp
+                &lt;/td&gt;
+            &lt;/tr&gt;
+        &lt;/tbody&gt;
+    &lt;/table&gt;
+
+    &lt;!-- SEZIONE TRASPORTATORE --&gt;
+    &lt;div class="section-box"&gt;
+        &lt;div class="title-center" style="margin-top: 0;"&gt;SPAZIO RISERVATO ALLA DITTA TRASPORTATRICE DEL PRODOTTO&lt;/div&gt;
+
+        &lt;p class="form-p"&gt;
+            Il sottoscritto &lt;span class="val"&gt;$lg_ditta_transp&lt;/span&gt; L.G. rappresentante della ditta 
+            &lt;span class="val"&gt;$ditta_trasp&lt;/span&gt; incaricata ad eseguire le operazioni di bunkeraggio di cui alla presente istanza da parte della ditta fornitrice denominata 
+            &lt;span class="val"&gt;$ditta_forn&lt;/span&gt; del prodotto come sopra descritto per caratteristiche qualitative e quantitative.
+        &lt;/p&gt;
+
+        &lt;div class="title-center"&gt;DICHIARA&lt;/div&gt;
+
+        &lt;ul class="decl-list"&gt;
+            &lt;li&gt;di essere a conoscenza delle norme che disciplinano il bunkeraggio nel Porto di Ortona e di assoggettarsi e uniformarsi alle prescrizioni contenute nel regolamento;&lt;/li&gt;
+            &lt;li&gt;che le autobotti saranno impiegate secondo il seguente programma:&lt;/li&gt;
+        &lt;/ul&gt;
+
+        &lt;!-- TABELLA PROGRAMMA AUTOBOTTI --&gt;
+        &lt;table class="data-table"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th style="width: 35%;"&gt;GIORNO DI LAVORO&lt;/th&gt;
+                    &lt;th style="width: 65%;"&gt;TARGA VEICOLO / NOMINATIVO AUTISTA&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;&lt;td style="height: 15px;"&gt;&amp;nbsp;&lt;/td&gt;&lt;td&gt;&amp;nbsp;&lt;/td&gt;&lt;/tr&gt;
+                &lt;tr&gt;&lt;td style="height: 15px;"&gt;&amp;nbsp;&lt;/td&gt;&lt;td&gt;&amp;nbsp;&lt;/td&gt;&lt;/tr&gt;
+                &lt;tr&gt;&lt;td style="height: 15px;"&gt;&amp;nbsp;&lt;/td&gt;&lt;td&gt;&amp;nbsp;&lt;/td&gt;&lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+        &lt;ul class="decl-list" style="font-size: 9.5px;"&gt;
+            &lt;li&gt;Che il prodotto da consegnare è conforme a quanto dichiarato nella presente istanza;&lt;/li&gt;
+            &lt;li&gt;Che il personale autista è regolarmente assunto alle nostre dipendenze/alle dipendenze della ditta che effettua il trasporto ed è munito di tutti i requisiti relativi alla condotta del mezzo impiegato per il rifornimento nonché è stato indottrinato circa i contenuti del “Regolamento per le operazioni di rifornimento di combustibili liquidi ed oli lubrificanti nel Porto di Ortona”.&lt;/li&gt;
+        &lt;/ul&gt;
+
+        &lt;!-- DATA E FIRMA DITTA --&gt;
+        &lt;table class="signature-table" style="margin-top: 8px;"&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td style="width: 50%; vertical-align: bottom;"&gt;
+                        &lt;strong&gt;$porto, lì &lt;u&gt;$data_attuale&lt;/u&gt;&lt;/strong&gt;
+                    &lt;/td&gt;
+                    &lt;td style="width: 50%; text-align: center; vertical-align: top;"&gt;
+                        IL RAPPRESENTANTE DELLA DITTA
+                        &lt;div style="height: 25px;"&gt;&lt;/div&gt;
+                        ____________________________________
+                    &lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+    &lt;/div&gt;
+
+&lt;/div&gt;</content>
 <metadata><author>admin</author>
 <version _T="NN"></version>
 <date _T="NN"></date>
@@ -351,7 +226,7 @@
 <format _T="NN" dtype="::NN"></format>
 <mask _T="NN" dtype="::NN"></mask>
 <editable _T="NN" dtype="::NN"></editable></g8rn1g3zs9>
-<gx2zzgnywp _newrecord="True::B" _pkey="gx2zzgnywp"><fieldpath dtype="::NN">@arrival_id.@vessel_details_id.@imbarcazione_id.@tip_imbarcazione_code.code</fieldpath>
+<gx31hzj6oh _pkey="gx31hzj6oh"><fieldpath dtype="::NN">@arrival_id.@vessel_details_id.@imbarcazione_id.@tip_imbarcazione_code.code</fieldpath>
 <dtype dtype="::NN">T</dtype>
 <fieldname dtype="::NN">arrival_id/Vessel/imbarcazione/Vessel type/Codice</fieldname>
 <varname dtype="::NN" _loadedValue="arrival_id_vessel_imbarcazione_vessel_type_codice">imbarcazione_tipo</varname>
@@ -360,7 +235,7 @@
 <df_template _T="NN" dtype="::NN"></df_template>
 <format _T="NN" dtype="::NN"></format>
 <mask _T="NN" dtype="::NN"></mask>
-<editable _T="NN" dtype="::NN"></editable></gx2zzgnywp>
+<editable _T="NN" dtype="::NN"></editable></gx31hzj6oh>
 <g8rn7vj4b5 _pkey="g8rn7vj4b5"><fieldpath dtype="::NN">@arrival_id.@agency_id.virtual_stamp</fieldpath>
 <dtype dtype="::NN">T</dtype>
 <fieldname dtype="::NN">arrival_id/Agenzia/virtual_stamp</fieldname>
@@ -683,302 +558,411 @@
 <editable _T="NN" dtype="::NN"></editable></g9yk1ukp29></varsbag>
 <parameters _T="BAG"></parameters>
 <email><attached_reports _T="BAG"></attached_reports></email>
-<content_css>.td_bord_bot{
-  border-bottom: 1px solid black;
+<content_css>/* Reset per evitare che bordi e padding allarghino le tabelle oltre la pagina */
+* {
+    box-sizing: border-box;
+    -webkit-box-sizing: border-box;
 }
-.td_bord_top{
-  border-top: 1px solid black;
-}</content_css>
-<compiled><_bunker_righe _tag="@bunker_righe">&lt;tr&gt;
-				&lt;td colspan="1" style="text-align: center;"&gt;
-					&lt;strong&gt;&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;$prodotto&lt;/span&gt;&lt;/span&gt;&lt;/strong&gt;&lt;/td&gt;
-				&lt;td colspan="1" style="text-align: center;"&gt;
-					&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&lt;strong&gt;$quantity&lt;/strong&gt;&lt;/span&gt;&lt;/span&gt;&lt;/td&gt;
-				&lt;td colspan="1" style="text-align: center;"&gt;
-					&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&lt;strong&gt;$zolfo&lt;/strong&gt;&lt;/span&gt;&lt;/span&gt;&lt;/td&gt;
-				&lt;td colspan="1" style="text-align: center;"&gt;
-					&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&lt;strong&gt;$punto_infiam&lt;/strong&gt;&lt;/span&gt;&lt;/span&gt;&lt;/td&gt;
-				&lt;td colspan="1" style="text-align: center;"&gt;
-					&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&lt;strong&gt;$denaturato&lt;/strong&gt;&lt;/span&gt;&lt;/span&gt;&lt;/td&gt;
-			&lt;/tr&gt;
-		</_bunker_righe>
-<main maintable="shipsteps.bunker" locale="it-IT" virtual_columns="@arrival_id.@vessel_details_id.@imbarcazione_id.@flag.codename,@arrival_id.@agency_id.fullstyle,@arrival_id.@agency_id.fullname,data_attuale,dati_cisterne" columns="$imb_sba,$navigazione,$doc_all,@arrival_id.@vessel_details_id.@imbarcazione_id.@flag.codename,@arrival_id.@vessel_details_id.@imbarcazione_id.nome,@arrival_id.@vessel_details_id.@imbarcazione_id.@tip_imbarcazione_code.code,@arrival_id.@agency_id.virtual_stamp,@arrival_id.@agency_id.agent_name,@arrival_id.@agency_id.agency_name,@arrival_id.@agency_id.address,@arrival_id.@agency_id.tel,@arrival_id.@agency_id.email,@arrival_id.@agency_id.web,@arrival_id.@agency_id.fullstyle,@arrival_id.@agency_id.fullname,@arrival_id.@vessel_details_id.@imbarcazione_id.imo,@arrival_id.@agency_id.@port.descrizione,$data_attuale,@arrival_id.@agency_id.agency_stamp,@arrival_id.@dock_id.dock_name,$rank_off,$name_off,$datetime_bunk,$datetime_bunk,$durata,$ditta_trasp,$iscr_dt,$lg_ditta_transp,$ditta_forn,$iscr_forn,@bunker_righe.prodotto,@bunker_righe.quantity,@bunker_righe.zolfo,@bunker_righe.punto_infiam,@bunker_righe.denaturato,@bunker_righe.targa_autista,$dati_cisterne,$stamp_transp" formats='{"agency_stamp": "auto", "date_bunk": "dd/MM/yyyy", "time_bunk": "HH:mm", "stamp_transp": "auto"}::JS' masks="{}::JS" editcols="{}::JS" df_templates="{}::JS" dtypes='{"imb_sba": "B", "navigazione": "T", "doc_all": "T", "bandiera": "A", "imbarcazione_nome": "T", "imbarcazione_tipo": "T", "virtual_stamp": "T", "agent_name": "T", "agency_name": "T", "agenzia_address": "T", "agenzia_tel": "T", "agenzia_email": "T", "agenzia_web": "T", "agenzia_fullstyle": "A", "user_signature": "T", "imo": "T", "porto": "T", "data_attuale": "A", "agency_stamp": "P", "banchina": "T", "rank_off": "T", "name_off": "T", "date_bunk": "DH", "time_bunk": "DH", "durata": "N", "ditta_trasp": "T", "iscr_dt": "T", "lg_ditta_transp": "T", "ditta_forn": "T", "iscr_forn": "T", "prodotto": "T", "quantity": "T", "zolfo": "T", "punto_infiam": "T", "denaturato": "T", "targa_autista": "T", "dati_cisterne": "T", "stamp_transp": "P"}::JS'>&lt;style&gt;.td_bord_bot{
-  border-bottom: 1px solid black;
+
+.genropy-print-container {
+    width: 100%;
+    max-width: 18.2cm;
+    margin: 0 auto;
+    font-family: Tahoma, Geneva, sans-serif;
+    font-size: 10.5px;
+    color: #000;
+    line-height: 1.3;
 }
-.td_bord_top{
-  border-top: 1px solid black;
-}&lt;/style&gt;&lt;div&gt;
-	&lt;table cellpadding="1" cellspacing="1" style="border-collapse:collapse;margin-left:10px;margin-top:15px;width:19cm;"&gt;
-		&lt;tbody&gt;
-			&lt;tr&gt;
-				&lt;td style="text-align: center;border:1px solid" width="180px"&gt;
-					&lt;span style="font-size:9px;"&gt;&lt;span style="font-family:arial,helvetica,sans-serif;"&gt;$@arrival_id.@agency_id.virtual_stamp&lt;/span&gt;&lt;/span&gt;&lt;/td&gt;
-				&lt;td&gt;
-					&lt;div&gt;
-						&lt;span style="font-size:12px;"&gt;&lt;strong&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&amp;#160;&amp;#160;&amp;#160;&amp;#160; Alla CAPITANERIA DI PORTO - GUARDIA COSTIERIA di $@arrival_id.@agency_id.@port.descrizione&lt;/span&gt;&lt;/strong&gt;&lt;/span&gt;&lt;/div&gt;
-					&lt;div&gt;
-						&lt;strong&gt;&lt;span style="font-size:12px;"&gt;&lt;em&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160; Sezione TECNICA&lt;/span&gt;&lt;/em&gt;&lt;/span&gt;&lt;/strong&gt;&lt;br&gt;
-						&amp;#160;&lt;/div&gt;
-				&lt;/td&gt;
-			&lt;/tr&gt;
-		&lt;/tbody&gt;
-	&lt;/table&gt;
-	&lt;div&gt;
-		&amp;#160;&lt;/div&gt;
-&lt;/div&gt;
 
-&lt;div&gt;
-	&lt;span style="font-size:12px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&amp;#160; &lt;/span&gt;&lt;/span&gt;&lt;br&gt;
-	&lt;table cellpadding="1" cellspacing="1" style="border-collapse:collapse;margin-left:10px;width:19cm;"&gt;
-		&lt;tbody&gt;
-			&lt;tr&gt;
-				&lt;td colspan="6"&gt;
-					&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;Il sottoscritto &lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&lt;strong&gt;$@arrival_id.@agency_id.agent_name,&lt;/strong&gt; &lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;Agente raccomandatario marittimo del/della &lt;/span&gt;&lt;/span&gt;&lt;strong&gt;&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&lt;strong&gt;$@arrival_id.@vessel_details_id.@imbarcazione_id.nome&lt;/strong&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/strong&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/td&gt;
-			&lt;/tr&gt;
-			&lt;tr&gt;
-				&lt;td colspan="6"&gt;
-					&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;di bandiera &lt;strong&gt;$@arrival_id.@vessel_details_id.@imbarcazione_id.@flag.codename&lt;/strong&gt;&lt;em&gt;&lt;strong&gt;, &lt;/strong&gt;&lt;/em&gt;numero IMO &lt;strong&gt;$@arrival_id.@vessel_details_id.@imbarcazione_id.imo &lt;/strong&gt;&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;ormeggiata/prevista ormeggiare nel porto di $@arrival_id.@agency_id.@port.descrizione presso la banchina:&lt;/span&gt;&lt;/span&gt;&lt;strong&gt;&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt; &lt;strong&gt;$@arrival_id.@dock_id.dock_name&lt;/strong&gt;&lt;/span&gt;&lt;/span&gt;&lt;/strong&gt;&lt;/span&gt;&lt;/span&gt;&lt;/td&gt;
-			&lt;/tr&gt;
-			&lt;tr&gt;
-				&lt;td colspan="6" style="text-align: center;"&gt;
-					&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&lt;strong&gt;CHIEDE&lt;/strong&gt;&lt;/span&gt;&lt;/span&gt;&lt;/td&gt;
-			&lt;/tr&gt;
-			&lt;tr&gt;
-				&lt;td colspan="6"&gt;
-					&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;di essere autorizzato ad effettuare operazioni di bunkeraggio del seguente prodotto &lt;em&gt;(di cui si allega apposita scheda tecnica)&lt;/em&gt;:&lt;/span&gt;&lt;/span&gt;&lt;/td&gt;
-			&lt;/tr&gt;
-		&lt;/tbody&gt;
-	&lt;/table&gt;
-&lt;/div&gt;
+/* Valori dinamici: testo continuo, grassetto e sottolineato */
+.val {
+    font-weight: bold;
+    text-decoration: underline;
+    display: inline;
+}
 
-&lt;div&gt;
-	&lt;table border="1" cellpadding="1" cellspacing="1" row_datasource="@bunker_righe" style="border-collapse:collapse;margin-left:10px;width:19cm;"&gt;
-		&lt;tbody&gt;
-			&lt;tr&gt;
-				&lt;td colspan="1" style="text-align: center;"&gt;
-					&lt;strong&gt;&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;Nome prodotto - Categoria - Classe&lt;/span&gt;&lt;/span&gt;&lt;/strong&gt;&lt;/td&gt;
-				&lt;td colspan="1" style="text-align: center;"&gt;
-					&lt;strong&gt;&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;Quantit&amp;#224;&lt;/span&gt;&lt;/span&gt;&lt;/strong&gt;&lt;/td&gt;
-				&lt;td colspan="1" style="text-align: center;"&gt;
-					&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&lt;strong&gt;Tenore di zolfo&lt;/strong&gt;&lt;/span&gt;&lt;/span&gt;&lt;/td&gt;
-				&lt;td colspan="1" style="text-align: center;"&gt;
-					&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&lt;strong&gt;Punto d'infiammabilit&amp;#224;&lt;/strong&gt;&lt;/span&gt;&lt;/span&gt;&lt;/td&gt;
-				&lt;td colspan="1" style="text-align: center;"&gt;
-					&lt;div&gt;
-						&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&lt;strong&gt;Combustibile&lt;/strong&gt;&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;
-					&lt;div&gt;
-						&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&lt;strong&gt;denaturato - SI o NO&lt;/strong&gt;&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;
-				&lt;/td&gt;
-			&lt;/tr&gt;
-			
+.form-p {
+    margin: 3px 0;
+    text-align: justify;
+}
+
+.title-center {
+    text-align: center;
+    font-weight: bold;
+    margin: 5px 0 3px 0;
+}
+
+/* Tabelle Dati */
+table.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+    margin: 5px 0;
+}
+
+table.data-table th, 
+table.data-table td {
+    border: 1px solid #000;
+    padding: 3px 2px;
+    word-wrap: break-word;
+    overflow: hidden;
+    font-size: 9.5px;
+}
+
+table.data-table th {
+    background-color: #f2f2f2;
+    text-align: center;
+    font-weight: bold;
+    vertical-align: middle;
+}
+
+/* Tabella Intestazione */
+table.header-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 5px;
+    margin-bottom: 8px;
+}
+
+.box-stamp {
+    width: 170px;
+    border: 1px solid #000;
+    text-align: center;
+    vertical-align: middle;
+    font-size: 8.5px;
+    padding: 3px;
+}
+
+.box-dest {
+    padding-left: 15px;
+    vertical-align: middle;
+}
+
+/* Sezione Ditta Trasportatrice */
+.section-box {
+    border-top: 1.5px solid #000;
+    margin-top: 4px;
+    padding-top: 3px;
+}
+
+/* Tabella Firma e Gestione Timbro Agenzia */
+table.signature-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 2px;
+    margin-bottom: 0px;
+}
+
+.stamp-container {
+    text-align: center;
+    font-size: 10.5px;
+    vertical-align: top;
+    padding: 0 !important;
+}
+
+.stamp-container em {
+    display: block;
+    margin-bottom: 0px;
+}
+
+/* TIMBRO PIÙ GRANDE:
+   Dimensioni aumentate a 140px con margini negativi calibrati */
+.stamp-container img {
+    display: block !important;
+    max-height: 140px !important;  /* Timbro ingrandito e ben leggibile */
+    max-width: 260px !important;
+    width: auto !important;
+    height: auto !important;
+    margin-top: -18px !important;    /* Assorbe lo spazio vuoto superiore */
+    margin-bottom: -22px !important; /* Assorbe lo spazio vuoto inferiore */
+    margin-left: auto !important;
+    margin-right: auto !important;
+}
+
+/* Liste */
+ul.decl-list {
+    margin: 2px </content_css>
+<compiled><_bunker_righe _tag="@bunker_righe">&lt;tr style="text-align: center;"&gt;
+                &lt;td style="text-align: left; font-weight: bold;"&gt;$prodotto&lt;/td&gt;
+                &lt;td&gt;&lt;strong&gt;$quantity&lt;/strong&gt;&lt;/td&gt;
+                &lt;td&gt;$zolfo&lt;/td&gt;
+                &lt;td&gt;$punto_infiam&lt;/td&gt;
+                &lt;td&gt;$denaturato&lt;/td&gt;
+            &lt;/tr&gt;
+        </_bunker_righe>
+<main maintable="shipsteps.bunker" locale="it" virtual_columns="@arrival_id.@vessel_details_id.@imbarcazione_id.@flag.codename,@arrival_id.@agency_id.fullstyle,@arrival_id.@agency_id.fullname,data_attuale,dati_cisterne" columns="$imb_sba,$navigazione,$doc_all,@arrival_id.@vessel_details_id.@imbarcazione_id.@flag.codename,@arrival_id.@vessel_details_id.@imbarcazione_id.nome,@arrival_id.@vessel_details_id.@imbarcazione_id.@tip_imbarcazione_code.code,@arrival_id.@agency_id.virtual_stamp,@arrival_id.@agency_id.agent_name,@arrival_id.@agency_id.agency_name,@arrival_id.@agency_id.address,@arrival_id.@agency_id.tel,@arrival_id.@agency_id.email,@arrival_id.@agency_id.web,@arrival_id.@agency_id.fullstyle,@arrival_id.@agency_id.fullname,@arrival_id.@vessel_details_id.@imbarcazione_id.imo,@arrival_id.@agency_id.@port.descrizione,$data_attuale,@arrival_id.@agency_id.agency_stamp,@arrival_id.@dock_id.dock_name,$rank_off,$name_off,$datetime_bunk,$datetime_bunk,$durata,$ditta_trasp,$iscr_dt,$lg_ditta_transp,$ditta_forn,$iscr_forn,@bunker_righe.prodotto,@bunker_righe.quantity,@bunker_righe.zolfo,@bunker_righe.punto_infiam,@bunker_righe.denaturato,@bunker_righe.targa_autista,$dati_cisterne,$stamp_transp" formats='{"agency_stamp": "auto", "date_bunk": "dd/MM/yyyy", "time_bunk": "HH:mm", "stamp_transp": "auto"}::JS' masks="{}::JS" editcols="{}::JS" df_templates="{}::JS" dtypes='{"imb_sba": "B", "navigazione": "T", "doc_all": "T", "bandiera": "A", "imbarcazione_nome": "T", "imbarcazione_tipo": "T", "virtual_stamp": "T", "agent_name": "T", "agency_name": "T", "agenzia_address": "T", "agenzia_tel": "T", "agenzia_email": "T", "agenzia_web": "T", "agenzia_fullstyle": "A", "user_signature": "T", "imo": "T", "porto": "T", "data_attuale": "A", "agency_stamp": "P", "banchina": "T", "rank_off": "T", "name_off": "T", "date_bunk": "DH", "time_bunk": "DH", "durata": "N", "ditta_trasp": "T", "iscr_dt": "T", "lg_ditta_transp": "T", "ditta_forn": "T", "iscr_forn": "T", "prodotto": "T", "quantity": "T", "zolfo": "T", "punto_infiam": "T", "denaturato": "T", "targa_autista": "T", "dati_cisterne": "T", "stamp_transp": "P"}::JS'>&lt;style&gt;/* Reset per evitare che bordi e padding allarghino le tabelle oltre la pagina */
+* {
+    box-sizing: border-box;
+    -webkit-box-sizing: border-box;
+}
+
+.genropy-print-container {
+    width: 100%;
+    max-width: 18.2cm;
+    margin: 0 auto;
+    font-family: Tahoma, Geneva, sans-serif;
+    font-size: 10.5px;
+    color: #000;
+    line-height: 1.3;
+}
+
+/* Valori dinamici: testo continuo, grassetto e sottolineato */
+.val {
+    font-weight: bold;
+    text-decoration: underline;
+    display: inline;
+}
+
+.form-p {
+    margin: 3px 0;
+    text-align: justify;
+}
+
+.title-center {
+    text-align: center;
+    font-weight: bold;
+    margin: 5px 0 3px 0;
+}
+
+/* Tabelle Dati */
+table.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+    margin: 5px 0;
+}
+
+table.data-table th, 
+table.data-table td {
+    border: 1px solid #000;
+    padding: 3px 2px;
+    word-wrap: break-word;
+    overflow: hidden;
+    font-size: 9.5px;
+}
+
+table.data-table th {
+    background-color: #f2f2f2;
+    text-align: center;
+    font-weight: bold;
+    vertical-align: middle;
+}
+
+/* Tabella Intestazione */
+table.header-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 5px;
+    margin-bottom: 8px;
+}
+
+.box-stamp {
+    width: 170px;
+    border: 1px solid #000;
+    text-align: center;
+    vertical-align: middle;
+    font-size: 8.5px;
+    padding: 3px;
+}
+
+.box-dest {
+    padding-left: 15px;
+    vertical-align: middle;
+}
+
+/* Sezione Ditta Trasportatrice */
+.section-box {
+    border-top: 1.5px solid #000;
+    margin-top: 4px;
+    padding-top: 3px;
+}
+
+/* Tabella Firma e Gestione Timbro Agenzia */
+table.signature-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 2px;
+    margin-bottom: 0px;
+}
+
+.stamp-container {
+    text-align: center;
+    font-size: 10.5px;
+    vertical-align: top;
+    padding: 0 !important;
+}
+
+.stamp-container em {
+    display: block;
+    margin-bottom: 0px;
+}
+
+/* TIMBRO PIÙ GRANDE:
+   Dimensioni aumentate a 140px con margini negativi calibrati */
+.stamp-container img {
+    display: block !important;
+    max-height: 140px !important;  /* Timbro ingrandito e ben leggibile */
+    max-width: 260px !important;
+    width: auto !important;
+    height: auto !important;
+    margin-top: -18px !important;    /* Assorbe lo spazio vuoto superiore */
+    margin-bottom: -22px !important; /* Assorbe lo spazio vuoto inferiore */
+    margin-left: auto !important;
+    margin-right: auto !important;
+}
+
+/* Liste */
+ul.decl-list {
+    margin: 2px &lt;/style&gt;&lt;div class="genropy-print-container"&gt;
+
+    &lt;!-- INTESTAZIONE --&gt;
+    &lt;table class="header-table"&gt;
+        &lt;tbody&gt;
+            &lt;tr&gt;
+                &lt;td class="box-stamp"&gt;
+                    $@arrival_id.@agency_id.virtual_stamp
+                &lt;/td&gt;
+                &lt;td class="box-dest"&gt;
+                    &lt;div style="font-size: 11.5px; font-weight: bold;"&gt;
+                        Alla CAPITANERIA DI PORTO - GUARDIA COSTIERA di $@arrival_id.@agency_id.@port.descrizione
+                    &lt;/div&gt;
+                    &lt;div style="font-size: 10.5px; font-weight: bold; font-style: italic; margin-top: 2px;"&gt;
+                        Sezione TECNICA
+                    &lt;/div&gt;
+                &lt;/td&gt;
+            &lt;/tr&gt;
+        &lt;/tbody&gt;
+    &lt;/table&gt;
+
+    &lt;!-- DATI ISTANZA --&gt;
+    &lt;p class="form-p"&gt;
+        Il sottoscritto &lt;span class="val"&gt;$@arrival_id.@agency_id.agent_name&lt;/span&gt;, Agente raccomandatario marittimo del/della 
+        &lt;span class="val"&gt;$@arrival_id.@vessel_details_id.@imbarcazione_id.nome&lt;/span&gt;, di bandiera &lt;span class="val"&gt;$@arrival_id.@vessel_details_id.@imbarcazione_id.@flag.codename&lt;/span&gt;, 
+        numero IMO &lt;span class="val"&gt;$@arrival_id.@vessel_details_id.@imbarcazione_id.imo&lt;/span&gt;, ormeggiata/prevista ormeggiare nel porto di $@arrival_id.@agency_id.@port.descrizione presso la banchina: 
+        &lt;span class="val"&gt;$@arrival_id.@dock_id.dock_name&lt;/span&gt;.
+    &lt;/p&gt;
+
+    &lt;div class="title-center"&gt;CHIEDE&lt;/div&gt;
+
+    &lt;p class="form-p"&gt;
+        di essere autorizzato ad effettuare operazioni di bunkeraggio del seguente prodotto &lt;em&gt;(di cui si allega apposita scheda tecnica)&lt;/em&gt;:
+    &lt;/p&gt;
+
+    &lt;!-- TABELLA PRODOTTI (GENROPY DATASOURCE) --&gt;
+    &lt;table class="data-table" row_datasource="@bunker_righe"&gt;
+        &lt;thead&gt;
+            &lt;tr&gt;
+                &lt;th style="width: 32%;"&gt;Nome prodotto - Categoria - Classe&lt;/th&gt;
+                &lt;th style="width: 15%;"&gt;Quantit&amp;#224;&lt;/th&gt;
+                &lt;th style="width: 15%;"&gt;Tenore di zolfo&lt;/th&gt;
+                &lt;th style="width: 18%;"&gt;Punto d'infiammabilit&amp;#224;&lt;/th&gt;
+                &lt;th style="width: 20%;"&gt;Combustibile&lt;br&gt;denaturato (SI/NO)&lt;/th&gt;
+            &lt;/tr&gt;
+        &lt;/thead&gt;
+        &lt;tbody&gt;
+            
 $@bunker_righe
 &lt;/tbody&gt;
-	&lt;/table&gt;
-	&lt;div style="text-align: justify;"&gt;
-		&lt;table cellpadding="1" cellspacing="1" style="border-collapse:collapse;margin-left:10px;width:19cm;"&gt;
-			&lt;tbody&gt;
-				&lt;tr&gt;
-					&lt;td width="225px"&gt;
-						&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;all'imbarcazione che rappresento per il giorno&lt;/span&gt;&lt;/span&gt;&lt;/td&gt;
-					&lt;td class="td_bord_bot"&gt;
-						&lt;strong&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&lt;span style="font-size:11px;"&gt;$datetime_bunk^date_bunk&lt;/span&gt;&lt;/span&gt;&lt;/strong&gt;&lt;/td&gt;
-					&lt;td width="90px"&gt;
-						&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;a partire dalle ore&lt;/span&gt;&lt;/span&gt;&lt;/td&gt;
-					&lt;td class="td_bord_bot"&gt;
-						&lt;strong&gt;&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;$datetime_bunk^time_bunk&lt;/span&gt;&lt;/span&gt;&lt;/strong&gt;&lt;/td&gt;
-					&lt;td width="130px"&gt;
-						&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;per la duranta presunta di&lt;/span&gt;&lt;/span&gt;&lt;/td&gt;
-					&lt;td class="td_bord_bot"&gt;
-						&lt;strong&gt;&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;$durata&lt;/span&gt;&lt;/span&gt;&lt;/strong&gt;&lt;/td&gt;
-					&lt;td&gt;
-						&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;ore sotto il controllo&lt;/span&gt;&lt;/span&gt;&lt;/td&gt;
-				&lt;/tr&gt;
-			&lt;/tbody&gt;
-		&lt;/table&gt;
-		&lt;table cellpadding="1" cellspacing="1" style="border-collapse:collapse;margin-left:10px;width:19cm;"&gt;
-			&lt;tbody&gt;
-				&lt;tr&gt;
-					&lt;td width="200px"&gt;
-						&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;del membro dell'equipaggio denominato&lt;/span&gt;&lt;/span&gt;&lt;/td&gt;
-					&lt;td class="td_bord_bot"&gt;
-						&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&lt;strong&gt;$name_off&lt;/strong&gt;&lt;/span&gt;&lt;/span&gt;&lt;/td&gt;
-					&lt;td width="110px"&gt;
-						&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&amp;#160;&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;avente la qualifica di &lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/td&gt;
-					&lt;td class="td_bord_bot" colspan="4"&gt;
-						&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&amp;#160;&lt;strong&gt;$rank_off&lt;/strong&gt;&lt;/span&gt;&lt;/span&gt;&lt;/td&gt;
-				&lt;/tr&gt;
-			&lt;/tbody&gt;
-		&lt;/table&gt;
-		&lt;div style="text-align: center;"&gt;
-			&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&lt;strong&gt;MEDIANTE&lt;/strong&gt;&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;
-		&lt;table cellpadding="1" cellspacing="1" style="border-collapse:collapse;margin-left:10px;width:19cm;"&gt;
-			&lt;tbody&gt;
-				&lt;tr&gt;
-					&lt;td width="270px"&gt;
-						&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;l'utilizzo delle seguenti autobotti appartenenti alla ditta&lt;/span&gt;&lt;/span&gt;&lt;/td&gt;
-					&lt;td class="td_bord_bot" width="280px"&gt;
-						&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&lt;strong&gt;$ditta_trasp&lt;/strong&gt;&lt;/span&gt;&lt;/span&gt;&lt;/td&gt;
-					&lt;td width="65px"&gt;
-						&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&amp;#160;&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;iscritta al n&amp;#176;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/td&gt;
-					&lt;td class="td_bord_bot" colspan="4"&gt;
-						&lt;strong&gt;&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&amp;#160;$iscr_dt&lt;/span&gt;&lt;/span&gt;&lt;/strong&gt;&lt;/td&gt;
-				&lt;/tr&gt;
-			&lt;/tbody&gt;
-		&lt;/table&gt;
-		&lt;div&gt;
-			&amp;#160;&amp;#160; &lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;del registro istituito da codesta Capitaneria di Porto ai sensi dell'articolo 68 del Codice della Navigazione e che trasportano combustibile proveniente &lt;/span&gt;&lt;/span&gt;&lt;/div&gt;
-		&lt;div&gt;
-			&lt;table cellpadding="1" cellspacing="1" style="border-collapse:collapse;margin-left:10px;width:19cm;"&gt;
-				&lt;tbody&gt;
-					&lt;tr&gt;
-						&lt;td width="50px"&gt;
-							&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;della ditta&lt;/span&gt;&lt;/span&gt;&lt;/td&gt;
-						&lt;td class="td_bord_bot" width="280px"&gt;
-							&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&lt;strong&gt;$ditta_forn&lt;/strong&gt;&lt;/span&gt;&lt;/span&gt;&lt;/td&gt;
-						&lt;td width="65px"&gt;
-							&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&amp;#160;&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;iscritta al n&amp;#176;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/td&gt;
-						&lt;td class="td_bord_bot" colspan="4"&gt;
-							&lt;strong&gt;&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&amp;#160;$iscr_forn&lt;/span&gt;&lt;/span&gt;&lt;/strong&gt;&lt;/td&gt;
-					&lt;/tr&gt;
-				&lt;/tbody&gt;
-			&lt;/table&gt;
-			&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&amp;#160;&amp;#160;&amp;#160; del Registro delle imprese autorizzate ad effettuare operazioni di bunkeraggio tenuto da codesta Capitaneria di Porto ai sensi del D.lgs. 205/2007&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;
-		&lt;div style="text-align: center;"&gt;
-			&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&lt;strong&gt;DICHIARA&lt;/strong&gt;&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;
-		&lt;div&gt;
-			&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&amp;#160;&amp;#160;&amp;#160; - di essere a conoscenza delle norme contenute nel &amp;#8220;Regolamento per le operazioni di rifornimento di combustibili liquidi ed oli lubrificanti nel &lt;/span&gt;&lt;/span&gt;&lt;/div&gt;
-		&lt;div&gt;
-			&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160; porto di Ortona&amp;#8221;;&lt;br&gt;
-			&amp;#160;&amp;#160;&amp;#160; - che osserver&amp;#224; le eventuali misure aggiuntive di sicurezza che codesto Comando riterr&amp;#224; opportuno prescrivere nell'atto di autorizzazione;&lt;br&gt;
-			&amp;#160;&amp;#160;&amp;#160; - che i mezzi antincendio di bordo sono in perfette condizioni e pronti all'impiego mediante personale facente parte dell'equipaggio e&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;
-		&lt;div&gt;
-			&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&amp;#160;&amp;#160;&amp;#160;&amp;#160;&amp;#160; munito dei certificati prescritti dalla STCW in materia antincendio.&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;
-	&lt;/div&gt;
-	&lt;table cellpadding="1" cellspacing="1" style="border-collapse:collapse;margin-left:10px;width:19cm;"&gt;
-		&lt;tbody&gt;
-			&lt;tr&gt;
-				&lt;td width="50px"&gt;
-					&lt;div&gt;
-						&amp;#160;&lt;/div&gt;
-				&lt;/td&gt;
-				&lt;td valign="top" width="300px"&gt;
-					&amp;#160;&lt;/td&gt;
-				&lt;td&gt;
-					&lt;div&gt;
-						&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&lt;em&gt;Agenzia Marittima - $@arrival_id.@agency_id.agency_name&lt;/em&gt;&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;
-				&lt;/td&gt;
-			&lt;/tr&gt;
-			&lt;tr&gt;
-				&lt;td&gt;
-					&amp;#160;&lt;/td&gt;
-				&lt;td&gt;
-					&amp;#160;&lt;/td&gt;
-				&lt;td style="text-align: center;"&gt;
-					&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&lt;em&gt;$@arrival_id.@agency_id.agency_stamp^agency_stamp&lt;/em&gt;&lt;/span&gt;&lt;/span&gt;&lt;/td&gt;
-			&lt;/tr&gt;
-		&lt;/tbody&gt;
-	&lt;/table&gt;
-&lt;/div&gt;
+    &lt;/table&gt;
 
-&lt;div&gt;
-	&lt;table cellpadding="1" cellspacing="1" style="border-collapse:collapse;margin-left:10px;width:19cm;"&gt;
-		&lt;tbody&gt;
-			&lt;tr&gt;
-				&lt;td class="td_bord_top" colspan="4" style="text-align: center;"&gt;
-					&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&lt;strong&gt;SPAZIO RISERVATO ALLA DITTA TRASPORTATRICE DEL PRODOTTO&lt;/strong&gt;&lt;/span&gt;&lt;/span&gt;&lt;/td&gt;
-			&lt;/tr&gt;
-			&lt;tr&gt;
-				&lt;td width="70px"&gt;
-					&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;Il sottoscritto&lt;/span&gt;&lt;/span&gt;&lt;/td&gt;
-				&lt;td class="td_bord_bot" width="150px"&gt;
-					&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&lt;strong&gt;$lg_ditta_transp&lt;/strong&gt;&lt;/span&gt;&lt;/span&gt;&lt;/td&gt;
-				&lt;td width="160px"&gt;
-					&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;L.G. rappresentante della ditta&lt;/span&gt;&lt;/span&gt;&lt;/td&gt;
-				&lt;td class="td_bord_bot"&gt;
-					&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&lt;strong&gt;$ditta_trasp&lt;/strong&gt;&lt;/span&gt;&lt;/span&gt;&lt;/td&gt;
-			&lt;/tr&gt;
-			&lt;tr&gt;
-				&lt;td colspan="4"&gt;
-					&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;Incaricata ad eseguire le operazioni di bunkeraggio di cui alla presente istanza da parte della ditta fornitrice denominata&lt;/span&gt;&lt;/span&gt;&lt;/td&gt;
-			&lt;/tr&gt;
-			&lt;tr&gt;
-				&lt;td class="td_bord_bot" colspan="2"&gt;
-					&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&lt;strong&gt;$ditta_forn&lt;/strong&gt;&lt;/span&gt;&lt;/span&gt;&lt;/td&gt;
-				&lt;td colspan="2"&gt;
-					&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;del prodotto come sopra descritto per caratteristiche qualitative e quantitative.&lt;/span&gt;&lt;/span&gt;&lt;/td&gt;
-			&lt;/tr&gt;
-		&lt;/tbody&gt;
-	&lt;/table&gt;
-	&lt;div style="text-align: center;"&gt;
-		&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&lt;strong&gt;DICHIARA&lt;/strong&gt;&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;
-	&lt;div&gt;
-		&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&amp;#160;&amp;#160;&amp;#160; di essere a conoscenza delle norme che disciplinano il bunkeraggio nel Porto di Ortona e di assoggettarsi e uniformarsi alle prescrizioni contenute&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;
-	&lt;div&gt;
-		&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&amp;#160;&amp;#160;&amp;#160; nel regolamento;&lt;br&gt;
-		&amp;#160;&amp;#160;&amp;#160; Che le autobotti saranno impiegate secondo il seguente programma:&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;
-&lt;/div&gt;
+    &lt;!-- DETTAGLI OPERATIVI --&gt;
+    &lt;p class="form-p"&gt;
+        all'imbarcazione che rappresento per il giorno &lt;span class="val"&gt;$datetime_bunk^date_bunk&lt;/span&gt; 
+        a partire dalle ore &lt;span class="val"&gt;$datetime_bunk^time_bunk&lt;/span&gt; 
+        per la durata presunta di &lt;span class="val"&gt;$durata&lt;/span&gt; ore sotto il controllo del membro dell'equipaggio denominato 
+        &lt;span class="val"&gt;$name_off&lt;/span&gt; avente la qualifica di &lt;span class="val"&gt;$rank_off&lt;/span&gt;.
+    &lt;/p&gt;
 
-&lt;div&gt;
-	&lt;table border="1" cellpadding="1" cellspacing="1" style="border-collapse:collapse;margin-left:10px;width:19cm;"&gt;
-		&lt;tbody&gt;
-			&lt;tr&gt;
-				&lt;td style="text-align: center;"&gt;
-					&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&lt;strong&gt;GIORNO DI LAVORO&lt;/strong&gt;&lt;/span&gt;&lt;/span&gt;&lt;/td&gt;
-				&lt;td style="text-align: center;"&gt;
-					&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&lt;strong&gt;TARGA VEICOLO / NOMINATIVO AUTISTA&lt;/strong&gt;&lt;/span&gt;&lt;/span&gt;&lt;/td&gt;
-			&lt;/tr&gt;
-			&lt;tr&gt;
-				&lt;td&gt;
-					&amp;#160;&lt;/td&gt;
-				&lt;td&gt;
-					&amp;#160;&lt;/td&gt;
-			&lt;/tr&gt;
-			&lt;tr&gt;
-				&lt;td&gt;
-					&amp;#160;&lt;/td&gt;
-				&lt;td&gt;
-					&amp;#160;&lt;/td&gt;
-			&lt;/tr&gt;
-			&lt;tr&gt;
-				&lt;td&gt;
-					&amp;#160;&lt;/td&gt;
-				&lt;td&gt;
-					&amp;#160;&lt;/td&gt;
-			&lt;/tr&gt;
-		&lt;/tbody&gt;
-	&lt;/table&gt;
-	&lt;div&gt;
-		&lt;span style="font-size:10px;"&gt;&amp;#160;&amp;#160; &lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;Che il prodotto da consegnare &amp;#232; conforme a quanto dichiarato nella presente istanza;&lt;br&gt;
-		&amp;#160;&amp;#160; Che il personale autista &amp;#232; regolarmente assunto alle nostre dipendenze/alle dipendenze della ditta che effettua il trasporto ed &amp;#232; munito di tutti i requisiti &lt;/span&gt;&lt;/span&gt;&lt;/div&gt;
-	&lt;div&gt;
-		&lt;span style="font-size:10px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&amp;#160;&amp;#160; relativi alla condotta del mezzo impiegato per il rifornimento nonch&amp;#233; &amp;#232; stato indottrinato circa i contenuti del &amp;#8220;Regolamento per le operazioni di &lt;/span&gt;&lt;/span&gt;&lt;/div&gt;
-	&lt;div&gt;
-		&lt;span style="font-size:10px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&amp;#160;&amp;#160; rifornimento di combustibili liquidi ed oli lubrificanti nel Porto di Ortona&amp;#8221;.&lt;/span&gt;&lt;/span&gt;&lt;/div&gt;
-	&lt;div&gt;
-		&lt;table cellpadding="1" cellspacing="1" style="border-collapse:collapse;margin-left:10px;width:19cm;"&gt;
-			&lt;tbody&gt;
-				&lt;tr&gt;
-					&lt;td width="350px"&gt;
-						&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;&lt;strong&gt;$@arrival_id.@agency_id.@port.descrizione &lt;u&gt;$data_attuale&lt;/u&gt;&lt;/strong&gt;&lt;/span&gt;&lt;/span&gt;&lt;/td&gt;
-					&lt;td&gt;
-						&lt;span style="font-size:11px;"&gt;&lt;span style="font-family:tahoma,geneva,sans-serif;"&gt;IL RAPPRESENTANTE DELLA DITTA&lt;/span&gt;&lt;/span&gt;&lt;/td&gt;
-				&lt;/tr&gt;
-				&lt;tr&gt;
-					&lt;td width="350px"&gt;
-						&amp;#160;&lt;/td&gt;
-					&lt;td&gt;
-						&amp;#160;&lt;/td&gt;
-				&lt;/tr&gt;
-			&lt;/tbody&gt;
-		&lt;/table&gt;
-	&lt;/div&gt;
-&lt;/div&gt;
+    &lt;div class="title-center"&gt;MEDIANTE&lt;/div&gt;
 
-&lt;div&gt;
-	&amp;#160;&lt;/div&gt;</main></compiled></data>
+    &lt;p class="form-p"&gt;
+        l'utilizzo delle seguenti autobotti appartenenti alla ditta &lt;span class="val"&gt;$ditta_trasp&lt;/span&gt; 
+        iscritta al n&amp;#176; &lt;span class="val"&gt;$iscr_dt&lt;/span&gt; del registro istituito da codesta Capitaneria di Porto ai sensi dell'articolo 68 del Codice della Navigazione e che trasportano combustibile proveniente dalla ditta 
+        &lt;span class="val"&gt;$ditta_forn&lt;/span&gt; iscritta al n&amp;#176; &lt;span class="val"&gt;$iscr_forn&lt;/span&gt; del Registro delle imprese autorizzate ad effettuare operazioni di bunkeraggio tenuto da codesta Capitaneria di Porto ai sensi del D.lgs. 205/2007.
+    &lt;/p&gt;
+
+    &lt;div class="title-center"&gt;DICHIARA&lt;/div&gt;
+
+    &lt;ul class="decl-list"&gt;
+        &lt;li&gt;di essere a conoscenza delle norme contenute nel &amp;#8220;Regolamento per le operazioni di rifornimento di combustibili liquidi ed oli lubrificanti nel porto di Ortona&amp;#8221;;&lt;/li&gt;
+        &lt;li&gt;che osserver&amp;#224; le eventuali misure aggiuntive di sicurezza che codesto Comando riterr&amp;#224; opportuno prescrivere nell'atto di autorizzazione;&lt;/li&gt;
+        &lt;li&gt;che i mezzi antincendio di bordo sono in perfette condizioni e pronti all'impiego mediante personale facente parte dell'equipaggio e munito dei certificati prescritti dalla STCW in materia antincendio.&lt;/li&gt;
+    &lt;/ul&gt;
+
+    &lt;!-- TIMBRO E FIRMA AGENZIA --&gt;
+    &lt;table class="signature-table"&gt;
+        &lt;tbody&gt;
+            &lt;tr&gt;
+                &lt;td style="width: 48%;"&gt;&lt;/td&gt;
+                &lt;td class="stamp-container" style="width: 52%;"&gt;
+                    &lt;em&gt;Agenzia Marittima - $@arrival_id.@agency_id.agency_name&lt;/em&gt;
+                    $@arrival_id.@agency_id.agency_stamp^agency_stamp
+                &lt;/td&gt;
+            &lt;/tr&gt;
+        &lt;/tbody&gt;
+    &lt;/table&gt;
+
+    &lt;!-- SEZIONE TRASPORTATORE --&gt;
+    &lt;div class="section-box"&gt;
+        &lt;div class="title-center" style="margin-top: 0;"&gt;SPAZIO RISERVATO ALLA DITTA TRASPORTATRICE DEL PRODOTTO&lt;/div&gt;
+
+        &lt;p class="form-p"&gt;
+            Il sottoscritto &lt;span class="val"&gt;$lg_ditta_transp&lt;/span&gt; L.G. rappresentante della ditta 
+            &lt;span class="val"&gt;$ditta_trasp&lt;/span&gt; incaricata ad eseguire le operazioni di bunkeraggio di cui alla presente istanza da parte della ditta fornitrice denominata 
+            &lt;span class="val"&gt;$ditta_forn&lt;/span&gt; del prodotto come sopra descritto per caratteristiche qualitative e quantitative.
+        &lt;/p&gt;
+
+        &lt;div class="title-center"&gt;DICHIARA&lt;/div&gt;
+
+        &lt;ul class="decl-list"&gt;
+            &lt;li&gt;di essere a conoscenza delle norme che disciplinano il bunkeraggio nel Porto di Ortona e di assoggettarsi e uniformarsi alle prescrizioni contenute nel regolamento;&lt;/li&gt;
+            &lt;li&gt;che le autobotti saranno impiegate secondo il seguente programma:&lt;/li&gt;
+        &lt;/ul&gt;
+
+        &lt;!-- TABELLA PROGRAMMA AUTOBOTTI --&gt;
+        &lt;table class="data-table"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th style="width: 35%;"&gt;GIORNO DI LAVORO&lt;/th&gt;
+                    &lt;th style="width: 65%;"&gt;TARGA VEICOLO / NOMINATIVO AUTISTA&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;&lt;td style="height: 15px;"&gt;&amp;#160;&lt;/td&gt;&lt;td&gt;&amp;#160;&lt;/td&gt;&lt;/tr&gt;
+                &lt;tr&gt;&lt;td style="height: 15px;"&gt;&amp;#160;&lt;/td&gt;&lt;td&gt;&amp;#160;&lt;/td&gt;&lt;/tr&gt;
+                &lt;tr&gt;&lt;td style="height: 15px;"&gt;&amp;#160;&lt;/td&gt;&lt;td&gt;&amp;#160;&lt;/td&gt;&lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+        &lt;ul class="decl-list" style="font-size: 9.5px;"&gt;
+            &lt;li&gt;Che il prodotto da consegnare &amp;#232; conforme a quanto dichiarato nella presente istanza;&lt;/li&gt;
+            &lt;li&gt;Che il personale autista &amp;#232; regolarmente assunto alle nostre dipendenze/alle dipendenze della ditta che effettua il trasporto ed &amp;#232; munito di tutti i requisiti relativi alla condotta del mezzo impiegato per il rifornimento nonch&amp;#233; &amp;#232; stato indottrinato circa i contenuti del &amp;#8220;Regolamento per le operazioni di rifornimento di combustibili liquidi ed oli lubrificanti nel Porto di Ortona&amp;#8221;.&lt;/li&gt;
+        &lt;/ul&gt;
+
+        &lt;!-- DATA E FIRMA DITTA --&gt;
+        &lt;table class="signature-table" style="margin-top: 8px;"&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td style="width: 50%; vertical-align: bottom;"&gt;
+                        &lt;strong&gt;$@arrival_id.@agency_id.@port.descrizione, l&amp;#236; &lt;u&gt;$data_attuale&lt;/u&gt;&lt;/strong&gt;
+                    &lt;/td&gt;
+                    &lt;td style="width: 50%; text-align: center; vertical-align: top;"&gt;
+                        IL RAPPRESENTANTE DELLA DITTA
+                        &lt;div style="height: 25px;"&gt;&lt;/div&gt;
+                        ____________________________________
+                    &lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+    &lt;/div&gt;
+
+&lt;/div&gt;</main></compiled></data>
 <authtags _T="NN" dtype="T" name_long="!![en]Auth tags" print_width="20::L" as="t0_authtags"></authtags>
 <private _T="B" dtype="B" name_long="!![en]Private" print_width="11::L" as="t0_private">False</private>
 <quicklist _T="NN" dtype="B" name_long="!![en]Quicklist" print_width="13::L" as="t0_quicklist"></quicklist>
 <flags dtype="T" name_long="!![en]Flags" print_width="20::L" as="t0_flags">is_print</flags>
-<required_pkg _T="NN" name_long="!![en]Required pkg" dtype="T" print_width="20::L" as="t0_required_pkg"></required_pkg>
-<preview _T="NN" name_long="!![en][it]Preview" dtype="T" as="t0_preview"></preview></GenRoBag>
+<required_pkg _T="NN" name_long="!![en]Required pkg" dtype="T" as="t0_required_pkg"></required_pkg>
+<preview _T="NN" name_long="!![en][it]Preview" dtype="T" as="t0_preview"></preview>
+<is_mail _T="B" sql_formula=":email ILIKE ANY(string_to_array($flags,','))" virtual_column="True::B" dtype="B" var_email="is_mail" static="True::B" as="t0_is_mail">False</is_mail>
+<is_row _T="B" sql_formula=":row ILIKE ANY(string_to_array($flags,','))" virtual_column="True::B" dtype="B" var_row="is_row" static="True::B" as="t0_is_row">False</is_row>
+<is_print _T="B" sql_formula=":print ILIKE ANY(string_to_array($flags,','))" virtual_column="True::B" dtype="B" var_print="is_print" static="True::B" as="t0_is_print">True</is_print></GenRoBag>
